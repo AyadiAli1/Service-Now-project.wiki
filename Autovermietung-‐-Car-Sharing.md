@@ -10,7 +10,9 @@ Kundenauswahl: Personen, die ein Auto mieten möchten, könnten die Plattform du
 Reservierung: Ein Mieter könnte ein Fahrzeug auswählen, das er mieten möchte, und über die Plattform eine Reservierungsanfrage stellen.
 
 Zustimmung des Eigentümers: Der Autobesitzer würde die Reservierungsanfrage erhalten und könnte entscheiden, ob er das Auto für den angeforderten Zeitraum vermieten möchte. Sie könnten auch die Flexibilität haben, Mietanfragen abzulehnen oder anzunehmen.
+
 +++++++++++++++
+
 Zahlung: Die Plattform könnte eine Zahlungsabwicklungsfunktion haben, die den Mieter zur Bezahlung des Mietpreises verpflichtet. Die Plattform würde eine Provision für die Vermittlung des Geschäfts einbehalten.
 
 Fahrzeugübergabe: Der Mieter und der Eigentümer würden sich auf einen Ort und eine Zeit für die Übergabe des Fahrzeugs einigen. Hier könnten bestimmte Vereinbarungen, Versicherungsfragen und ein Übergabeprotokoll relevant sein.
@@ -18,5 +20,7 @@ Fahrzeugübergabe: Der Mieter und der Eigentümer würden sich auf einen Ort und
 Nutzung des Fahrzeugs: Während des vereinbarten Zeitraums könnte der Mieter das Auto nutzen, wie es ein Mieter von einer traditionellen Autovermietung tun würde.
 
 Fahrzeugrückgabe: Am Ende des Mietzeitraums würde der Mieter das Auto an den Eigentümer zurückgeben. Hier könnte eine Inspektion des Fahrzeugs auf Schäden und der Zustand des Autos relevant sein.
+
 +++++++++++++++
+
 Bewertungen und Feedback: Nutzer + Eigentümer bestätigen Rückgabe. Nach Abschluss der Miete könnten Mieter und Eigentümer sich gegenseitig bewerten und Feedback hinterlassen, um anderen Nutzern bei der Auswahl von Fahrzeugen zu helfen.
